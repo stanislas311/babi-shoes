@@ -1,5 +1,6 @@
 {
   "name": "babi-shoes",
+  "homepage": "https://stanislas311.github.io/babi-shoes",
   "version": "1.0.0",
   "private": true,
   "dependencies": {
